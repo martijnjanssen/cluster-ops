@@ -46,7 +46,7 @@ metadata:
   labels:
     app: pihole
 spec:
-  type: LoadBalancer
+  type: ClusterIP
   selector:
     app: pihole
   ports:
@@ -67,7 +67,7 @@ metadata:
   labels:
     app: pihole
 spec:
-  type: LoadBalancer
+  type: ClusterIP
   selector:
     app: pihole
   ports:

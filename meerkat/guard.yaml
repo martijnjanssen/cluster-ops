@@ -49,7 +49,7 @@ metadata:
   annotations:
     traefik.ingress.kubernetes.io/service.serversscheme: h2c
 spec:
-  type: LoadBalancer
+  type: ClusterIP
   selector:
     app: guard
   ports:
